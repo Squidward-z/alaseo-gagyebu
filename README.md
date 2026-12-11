@@ -7,7 +7,7 @@
 
 ## 다운로드
 
-👉 **[알아서 가계부 받기 (최신 v3.7)](https://github.com/Squidward-z/alaseo-gagyebu/raw/main/download/alaseo-gagyebu.apk)**
+👉 **[알아서 가계부 받기 (최신 v3.7.1)](https://github.com/Squidward-z/alaseo-gagyebu/raw/main/download/alaseo-gagyebu.apk)**
 
 링크를 누르면 바로 설치 파일(apk, 약 0.5MB)이 내려받아져요. 이 링크는 항상 최신 버전을 가리켜요.
 이 페이지에서 받은 파일만 정식 파일이에요. 다른 곳에서 받은 '알아서 가계부'는 설치하지 마세요.
@@ -60,7 +60,8 @@
 
 | 버전 | 바뀐 점 |
 | --- | --- |
+| v3.7.1 | 직접 입력에도 할부 개월 수 선택 추가 |
 | v3.7 | 할부 결제를 개월 수로 나눠 매달 계산 (설정에서 끌 수 있음) |
 | v3.6.2 | 휴대폰 글꼴 자동 적용(시험), 카톡 송금·은행 입출금 알림 제외, 위젯 글씨 개선, 파스텔 테마 추가, 클라우드 자동 백업 끔 |
 
-파일 확인값(SHA-256, v3.7): `97bcb2a61f0127292fde8cc1ff35887bc4ebdc00e34e12e918385108d0541e44`
+파일 확인값(SHA-256, v3.7.1): `a00d4282986058fffaa98e8ca57718dc35be97eff0420fdf65d6d2cdc7207e50`
